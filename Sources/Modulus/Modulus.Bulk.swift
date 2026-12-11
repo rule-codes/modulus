@@ -1,5 +1,4 @@
 extension Modulus {
-    /// The bulk modulus: stress per strain in volume, stored in pascals.
     public enum Bulk {}
 }
 
@@ -8,10 +7,8 @@ extension Modulus.Bulk: Quantity.Kind {
 }
 
 extension Modulus.Bulk {
-    /// An amount of this kind, its scalar in pascals.
     public typealias Value<Scalar> = Tagged<Modulus.Bulk, Scalar>
 
-    /// An amount of this kind given in pascals.
     @inlinable
     public static func pascals<Scalar>(_ scalar: Scalar) -> Value<Scalar> {
         amount(scalar)
