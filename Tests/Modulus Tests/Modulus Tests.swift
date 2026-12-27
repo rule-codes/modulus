@@ -23,8 +23,8 @@ extension `Modulus Tests` {
     }
 
     @Suite struct `Young's modulus is a stress over a strain` {
-        @Test func `Its dimension balances`() {
-            #expect(Modulus.Young.dimension == Stress.dimension / Strain.dimension)
+        @Test func `Its dimension balances`() throws {
+            #expect(try Modulus.Young.dimension == Stress.dimension / Strain.dimension)
         }
 
         @Test func `A stress over a strain, and back`() {
